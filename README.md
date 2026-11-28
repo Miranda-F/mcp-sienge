@@ -24,13 +24,6 @@ O servidor compilado fica em `dist/index.js`.
 
 O build precisa de internet: a documentação OpenAPI da Sienge **não é distribuída neste repositório**. Ela é baixada do site oficial (`https://api.sienge.com.br/v1/docs/`) para `docs/openapi/`, e o catálogo de rotas permitidas (`src/generated/rotas.json`) é gerado a partir dela. Para baixar e gerar de novo quando a Sienge atualizar a API, rode `npm run atualizar:rotas`.
 
-## Duas formas de rodar
-
-| Modo | Onde roda | Como o Openbot conecta | Onde fica a senha do Sienge |
-|---|---|---|---|
-| **HTTP** (`dist/http.js`) | Servidor (Docker) | Streamable HTTP + token | Só no servidor |
-| **stdio** (`dist/index.js`) | No computador de cada usuário | STDIO (comando local) | No Openbot de cada usuário |
-
 ## Deploy em servidor (modo HTTP, Docker)
 
 **1. Gere um token de acesso**, que é a senha para conectar ao MCP:
